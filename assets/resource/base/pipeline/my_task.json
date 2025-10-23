@@ -1,0 +1,7 @@
+{
+    "test1":{
+       "recognition" :"TemplateMatch",
+       "template":"test1.png",
+       "action":"Click"
+    }
+}
